@@ -1,0 +1,1 @@
+![](https://images.unsplash.com/photo-1515361272650-f432a9320bd8?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=f0163a8a6df6734ee5cb662b2d2a690f&auto=format&fit=crop&w=934&q=80)Welcome to the joaoamaral.github.io wiki!
